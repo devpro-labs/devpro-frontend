@@ -42,6 +42,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9641963820563153"
+     crossOrigin="anonymous"/>
       <body className={`font-sans antialiased`}>
         <ClerkProvider>
           <QueryClientProviderWrapper>
